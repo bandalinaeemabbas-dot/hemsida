@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <!-- UTF-8 gör att å, ä och ö visas rätt -->
+  <meta charset="UTF-8">
+  <!-- Gör att sidan fungerar bra på mobilen -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restaurang Fjädern - Välkommen</title>
+  <!-- Länkar till den gemensamma CSS-filen -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Sidhuvud med restaurangens namn -->
+<div class="header">
+  <h1>Restaurang Fjädern</h1>
+  <p>Svensk husmanskost med en modern twist</p>
+</div>
+
+<!-- Menyn: samma på alla sidor. class="active" visar vilken sida man är på -->
+<div class="topnav">
+  <a href="index.html" class="active">Välkommen</a>
+  <a href="meny.html">Meny</a>
+  <a href="hitta-oss.html">Hitta oss</a>
+  <a href="boka-bord.html" style="float:right">Boka bord</a>
+</div>
+
+<div class="row">
+  <!-- Vänstra kolumnen: huvudinnehållet -->
+  <div class="leftcolumn">
+
+    <!-- Välkomsttext -->
+    <div class="card">
+      <h2>Välkommen till oss!</h2>
+      <h5>Öppnade i Stockholm 2020</h5>
+      <div class="fakeimg" style="height:200px;">Bild på restaurangen</div>
+      <p>Restaurang Fjädern är en mysig restaurang mitt i stan. Vi lagar svensk mat från grunden med råvaror från lokala bönder.</p>
+      <p>Oavsett om du vill äta en snabb lunch eller fira något speciellt på kvällen är du varmt välkommen hos oss.</p>
+    </div>
+
+    <!-- Extra innehåll: veckans nyhet -->
+    <div class="card">
+      <h2>Nyhet: Julbord i december</h2>
+      <h5>Gäller 1–23 december 2026</h5>
+      <div class="fakeimg" style="height:200px;">Bild på julbordet</div>
+      <p>Nu dukar vi upp vårt stora julbord med sill, köttbullar, Janssons frestelse och mycket mer.</p>
+      <p>Julbordet kostar 495 kr per person. <a href="boka-bord.html">Boka bord här</a> – det brukar bli fullt!</p>
+    </div>
+  </div>
+
+  <!-- Högra kolumnen: extra info -->
+  <div class="rightcolumn">
+
+    <!-- Öppettider -->
+    <div class="card">
+      <h3>Öppettider</h3>
+      <p>Mån–Fre: 11–22<br>
+         Lör: 12–23<br>
+         Sön: Stängt</p>
+    </div>
+
+    <!-- Dagens lunch -->
+    <div class="card">
+      <h3>Dagens lunch</h3>
+      <div class="fakeimg"><p>Bild</p></div>
+      <p>Köttbullar med potatismos och lingon – 129 kr</p>
+    </div>
+
+    <!-- Vad gästerna tycker -->
+    <div class="card">
+      <h3>Våra gäster säger</h3>
+      <p><em>"Bästa köttbullarna i stan!"</em><br>– Anna</p>
+    </div>
+  </div>
+</div>
+
+<!-- Sidfot -->
+<div class="footer">
+  <p>© 2026 Restaurang Fjädern | Storgatan 12, Stockholm | 08-123 45 67</p>
+</div>
+
+</body>
+</html>
